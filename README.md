@@ -2,7 +2,7 @@
 
 **Forcefully Eliminating Advertising Redirects**
 
-Open-source userscript that skips wait pages, countdowns, and ad redirects on common link shorteners. Current version: **V3.2** (still testing).
+Open-source userscript that skips wait pages, countdowns, and ad redirects on common link shorteners. Current version: **V3.6**
 
 > Not a universal one-click button for the entire internet. It is a browser userscript with per-site handlers and client-side bypasses where they apply.
 
@@ -45,7 +45,7 @@ The real `@match` list lives in the header of [`F.E.A.R.user.js`](./F.E.A.R.user
 ## Install
 
 1. Install Violentmonkey.
-2. Open [`F.E.A.R.user.js`](https://github.com/ajyats/F.E.A.R/blob/main/F.E.A.R.user.js).
+2. Open [`F.E.A.R.user.js`](https://github.com/TheNotoriousAJYates/MCB_F.E.A.R/blob/main/F.E.A.R.user.js).
 3. Click **Raw** and accept the install prompt.
 4. Reload the shortener tab.
 
