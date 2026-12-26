@@ -524,7 +524,7 @@ async function showServerMessages(messages) {
       await sleep(parseFloat(wait) * 1000);
       continue;
     }
-    const countdown = message.match(/Waiting ([\d.]+)s (for the premium wall|before sending PMD)/);
+    const countdown = message.match(/Waiting ([\d.]+)s (for the premium wall|before sending PMD|for the Start offer button|for work\.ink response)/);
     if (countdown) startPremiumCountdown(parseFloat(countdown[1]), message.slice(0, countdown.index), countdown[2]);
     else addConsoleMessage(message);
   }
