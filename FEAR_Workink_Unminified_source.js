@@ -300,7 +300,6 @@ function askBackend(payl, sessionId, version) {
     method: 'GET',
     headers: { Accept: 'text/event-stream' },
     cache: 'no-store',
-    targetAddressSpace: 'loopback',
   });
 }
 
